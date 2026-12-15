@@ -3,10 +3,6 @@
 [![npm](https://img.shields.io/npm/v/@fliq/sdk.svg)](https://www.npmjs.com/package/@fliq/sdk)
 [![CI](https://github.com/fliq-sh/sdk-ts/actions/workflows/ci.yml/badge.svg)](https://github.com/fliq-sh/sdk-ts/actions/workflows/ci.yml)
 
-```bash
-npm install @fliq/sdk
-```
-
 Official TypeScript SDK for [Fliq](https://fliq.sh) — reliable HTTP job
 scheduling. Schedule one-off or cron HTTP calls, queue rate-limited outbound
 traffic with **buffers**, and inspect every execution attempt — with auth,
